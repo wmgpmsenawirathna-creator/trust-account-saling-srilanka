@@ -1,0 +1,545 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Browse Accounts | Trust Account Selling Sri Lanka</title>
+    <meta name="description" content="Browse verified Facebook, YouTube, TikTok, Instagram and Gaming accounts for sale in Sri Lanka.">
+    
+    <!-- Google Fonts - Poppins -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">
+                <div class="logo-icon">
+                    <i class="fas fa-shield-alt"></i>
+                </div>
+                <span>Trust Account Selling SL</span>
+            </a>
+            
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="categories.html">Categories</a></li>
+                <li><a href="sell.html">Sell Account</a></li>
+                <li><a href="how-it-works.html">How It Works</a></li>
+                <li><a href="terms.html">Terms</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            
+            <button class="mobile-menu-btn" aria-label="Toggle menu">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <header class="page-header">
+        <div class="container">
+            <h1>Available Accounts</h1>
+            <p>Browse our collection of verified accounts. All transactions are handled securely by our admin team.</p>
+        </div>
+    </header>
+
+    <!-- Accounts Listing Section -->
+    <section class="accounts-page">
+        <div class="container">
+            <!-- Filters -->
+            <div class="accounts-filter">
+                <div class="filter-row">
+                    <div class="filter-group">
+                        <label for="category-filter">Category</label>
+                        <select id="category-filter">
+                            <option value="all">All Categories</option>
+                            <option value="facebook">Facebook</option>
+                            <option value="youtube">YouTube</option>
+                            <option value="tiktok">TikTok</option>
+                            <option value="instagram">Instagram</option>
+                            <option value="gaming">Gaming</option>
+                        </select>
+                    </div>
+                    <div class="filter-group">
+                        <label for="price-filter">Price Range</label>
+                        <select id="price-filter">
+                            <option value="all">All Prices</option>
+                            <option value="0-10000">Under Rs. 10,000</option>
+                            <option value="10000-25000">Rs. 10,000 - 25,000</option>
+                            <option value="25000-50000">Rs. 25,000 - 50,000</option>
+                            <option value="50000-plus">Above Rs. 50,000</option>
+                        </select>
+                    </div>
+                    <div class="filter-group">
+                        <a href="sell.html" class="btn btn-primary">
+                            <i class="fas fa-tag"></i> Sell Your Account
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Results Count -->
+            <p class="accounts-count">Showing <span>9</span> verified accounts</p>
+
+            <!-- Accounts Grid -->
+            <div class="accounts-grid">
+                <!-- Facebook Account 1 -->
+                <div class="account-card" data-category="facebook" data-price="12500">
+                    <div class="account-header">
+                        <div class="account-platform-icon">
+                            <i class="fab fa-facebook-f"></i>
+                        </div>
+                        <div class="account-type-info">
+                            <h4>Facebook Page</h4>
+                            <p>Lifestyle & Entertainment</p>
+                        </div>
+                    </div>
+                    <div class="account-body">
+                        <div class="account-stats">
+                            <div class="stat-item">
+                                <span class="stat-value">45K</span>
+                                <span class="stat-label">Followers</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-value">2 yrs</span>
+                                <span class="stat-label">Age</span>
+                            </div>
+                        </div>
+                        <div class="account-pricing">
+                            <div class="price-row">
+                                <span class="price-label">Seller Price</span>
+                                <span class="price-value">Rs. 12,000</span>
+                            </div>
+                            <div class="price-row">
+                                <span class="price-label">Service Fee</span>
+                                <span class="price-value">Rs. 500</span>
+                            </div>
+                            <div class="price-row total">
+                                <span class="price-label">Buyer Total</span>
+                                <span class="price-value">Rs. 12,500</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="account-footer">
+                        <button class="btn btn-primary btn-full" onclick="handleBuyClick('FB001')">
+                            <i class="fas fa-info-circle"></i> Buy Now
+                        </button>
+                    </div>
+                </div>
+
+                <!-- YouTube Account 1 -->
+                <div class="account-card" data-category="youtube" data-price="26000">
+                    <div class="account-header">
+                        <div class="account-platform-icon">
+                            <i class="fab fa-youtube"></i>
+                        </div>
+                        <div class="account-type-info">
+                            <h4>YouTube Channel</h4>
+                            <p>Tech Reviews</p>
+                        </div>
+                    </div>
+                    <div class="account-body">
+                        <div class="account-stats">
+                            <div class="stat-item">
+                                <span class="stat-value">15K</span>
+                                <span class="stat-label">Subscribers</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-value">3 yrs</span>
+                                <span class="stat-label">Age</span>
+                            </div>
+                        </div>
+                        <div class="account-pricing">
+                            <div class="price-row">
+                                <span class="price-label">Seller Price</span>
+                                <span class="price-value">Rs. 25,000</span>
+                            </div>
+                            <div class="price-row">
+                                <span class="price-label">Service Fee</span>
+                                <span class="price-value">Rs. 1,000</span>
+                            </div>
+                            <div class="price-row total">
+                                <span class="price-label">Buyer Total</span>
+                                <span class="price-value">Rs. 26,000</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="account-footer">
+                        <button class="btn btn-primary btn-full" onclick="handleBuyClick('YT001')">
+                            <i class="fas fa-info-circle"></i> Buy Now
+                        </button>
+                    </div>
+                </div>
+
+                <!-- TikTok Account 1 -->
+                <div class="account-card" data-category="tiktok" data-price="8500">
+                    <div class="account-header">
+                        <div class="account-platform-icon">
+                            <i class="fab fa-tiktok"></i>
+                        </div>
+                        <div class="account-type-info">
+                            <h4>TikTok Account</h4>
+                            <p>Dance & Entertainment</p>
+                        </div>
+                    </div>
+                    <div class="account-body">
+                        <div class="account-stats">
+                            <div class="stat-item">
+                                <span class="stat-value">32K</span>
+                                <span class="stat-label">Followers</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-value">1 yr</span>
+                                <span class="stat-label">Age</span>
+                            </div>
+                        </div>
+                        <div class="account-pricing">
+                            <div class="price-row">
+                                <span class="price-label">Seller Price</span>
+                                <span class="price-value">Rs. 8,000</span>
+                            </div>
+                            <div class="price-row">
+                                <span class="price-label">Service Fee</span>
+                                <span class="price-value">Rs. 500</span>
+                            </div>
+                            <div class="price-row total">
+                                <span class="price-label">Buyer Total</span>
+                                <span class="price-value">Rs. 8,500</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="account-footer">
+                        <button class="btn btn-primary btn-full" onclick="handleBuyClick('TK001')">
+                            <i class="fas fa-info-circle"></i> Buy Now
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Instagram Account 1 -->
+                <div class="account-card" data-category="instagram" data-price="18000">
+                    <div class="account-header">
+                        <div class="account-platform-icon">
+                            <i class="fab fa-instagram"></i>
+                        </div>
+                        <div class="account-type-info">
+                            <h4>Instagram Profile</h4>
+                            <p>Fashion & Lifestyle</p>
+                        </div>
+                    </div>
+                    <div class="account-body">
+                        <div class="account-stats">
+                            <div class="stat-item">
+                                <span class="stat-value">28K</span>
+                                <span class="stat-label">Followers</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-value">2 yrs</span>
+                                <span class="stat-label">Age</span>
+                            </div>
+                        </div>
+                        <div class="account-pricing">
+                            <div class="price-row">
+                                <span class="price-label">Seller Price</span>
+                                <span class="price-value">Rs. 17,000</span>
+                            </div>
+                            <div class="price-row">
+                                <span class="price-label">Service Fee</span>
+                                <span class="price-value">Rs. 1,000</span>
+                            </div>
+                            <div class="price-row total">
+                                <span class="price-label">Buyer Total</span>
+                                <span class="price-value">Rs. 18,000</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="account-footer">
+                        <button class="btn btn-primary btn-full" onclick="handleBuyClick('IG001')">
+                            <i class="fas fa-info-circle"></i> Buy Now
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Gaming Account 1 -->
+                <div class="account-card" data-category="gaming" data-price="5500">
+                    <div class="account-header">
+                        <div class="account-platform-icon">
+                            <i class="fas fa-gamepad"></i>
+                        </div>
+                        <div class="account-type-info">
+                            <h4>Mobile Legends</h4>
+                            <p>Epic V Rank Account</p>
+                        </div>
+                    </div>
+                    <div class="account-body">
+                        <div class="account-stats">
+                            <div class="stat-item">
+                                <span class="stat-value">85</span>
+                                <span class="stat-label">Heroes</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-value">120+</span>
+                                <span class="stat-label">Skins</span>
+                            </div>
+                        </div>
+                        <div class="account-pricing">
+                            <div class="price-row">
+                                <span class="price-label">Seller Price</span>
+                                <span class="price-value">Rs. 5,000</span>
+                            </div>
+                            <div class="price-row">
+                                <span class="price-label">Service Fee</span>
+                                <span class="price-value">Rs. 500</span>
+                            </div>
+                            <div class="price-row total">
+                                <span class="price-label">Buyer Total</span>
+                                <span class="price-value">Rs. 5,500</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="account-footer">
+                        <button class="btn btn-primary btn-full" onclick="handleBuyClick('GM001')">
+                            <i class="fas fa-info-circle"></i> Buy Now
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Facebook Account 2 -->
+                <div class="account-card" data-category="facebook" data-price="22000">
+                    <div class="account-header">
+                        <div class="account-platform-icon">
+                            <i class="fab fa-facebook-f"></i>
+                        </div>
+                        <div class="account-type-info">
+                            <h4>Facebook Group</h4>
+                            <p>Buy & Sell Community</p>
+                        </div>
+                    </div>
+                    <div class="account-body">
+                        <div class="account-stats">
+                            <div class="stat-item">
+                                <span class="stat-value">85K</span>
+                                <span class="stat-label">Members</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-value">4 yrs</span>
+                                <span class="stat-label">Age</span>
+                            </div>
+                        </div>
+                        <div class="account-pricing">
+                            <div class="price-row">
+                                <span class="price-label">Seller Price</span>
+                                <span class="price-value">Rs. 20,000</span>
+                            </div>
+                            <div class="price-row">
+                                <span class="price-label">Service Fee</span>
+                                <span class="price-value">Rs. 2,000</span>
+                            </div>
+                            <div class="price-row total">
+                                <span class="price-label">Buyer Total</span>
+                                <span class="price-value">Rs. 22,000</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="account-footer">
+                        <button class="btn btn-primary btn-full" onclick="handleBuyClick('FB002')">
+                            <i class="fas fa-info-circle"></i> Buy Now
+                        </button>
+                    </div>
+                </div>
+
+                <!-- YouTube Account 2 -->
+                <div class="account-card" data-category="youtube" data-price="45000">
+                    <div class="account-header">
+                        <div class="account-platform-icon">
+                            <i class="fab fa-youtube"></i>
+                        </div>
+                        <div class="account-type-info">
+                            <h4>YouTube Channel</h4>
+                            <p>Cooking & Recipes (Monetized)</p>
+                        </div>
+                    </div>
+                    <div class="account-body">
+                        <div class="account-stats">
+                            <div class="stat-item">
+                                <span class="stat-value">52K</span>
+                                <span class="stat-label">Subscribers</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-value">2 yrs</span>
+                                <span class="stat-label">Age</span>
+                            </div>
+                        </div>
+                        <div class="account-pricing">
+                            <div class="price-row">
+                                <span class="price-label">Seller Price</span>
+                                <span class="price-value">Rs. 42,000</span>
+                            </div>
+                            <div class="price-row">
+                                <span class="price-label">Service Fee</span>
+                                <span class="price-value">Rs. 3,000</span>
+                            </div>
+                            <div class="price-row total">
+                                <span class="price-label">Buyer Total</span>
+                                <span class="price-value">Rs. 45,000</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="account-footer">
+                        <button class="btn btn-primary btn-full" onclick="handleBuyClick('YT002')">
+                            <i class="fas fa-info-circle"></i> Buy Now
+                        </button>
+                    </div>
+                </div>
+
+                <!-- TikTok Account 2 -->
+                <div class="account-card" data-category="tiktok" data-price="15000">
+                    <div class="account-header">
+                        <div class="account-platform-icon">
+                            <i class="fab fa-tiktok"></i>
+                        </div>
+                        <div class="account-type-info">
+                            <h4>TikTok Account</h4>
+                            <p>Comedy & Skits</p>
+                        </div>
+                    </div>
+                    <div class="account-body">
+                        <div class="account-stats">
+                            <div class="stat-item">
+                                <span class="stat-value">65K</span>
+                                <span class="stat-label">Followers</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-value">1.5 yrs</span>
+                                <span class="stat-label">Age</span>
+                            </div>
+                        </div>
+                        <div class="account-pricing">
+                            <div class="price-row">
+                                <span class="price-label">Seller Price</span>
+                                <span class="price-value">Rs. 14,000</span>
+                            </div>
+                            <div class="price-row">
+                                <span class="price-label">Service Fee</span>
+                                <span class="price-value">Rs. 1,000</span>
+                            </div>
+                            <div class="price-row total">
+                                <span class="price-label">Buyer Total</span>
+                                <span class="price-value">Rs. 15,000</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="account-footer">
+                        <button class="btn btn-primary btn-full" onclick="handleBuyClick('TK002')">
+                            <i class="fas fa-info-circle"></i> Buy Now
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Gaming Account 2 -->
+                <div class="account-card" data-category="gaming" data-price="12000">
+                    <div class="account-header">
+                        <div class="account-platform-icon">
+                            <i class="fas fa-gamepad"></i>
+                        </div>
+                        <div class="account-type-info">
+                            <h4>PUBG Mobile</h4>
+                            <p>Conqueror Rank, 150+ Outfits</p>
+                        </div>
+                    </div>
+                    <div class="account-body">
+                        <div class="account-stats">
+                            <div class="stat-item">
+                                <span class="stat-value">72</span>
+                                <span class="stat-label">Level</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-value">150+</span>
+                                <span class="stat-label">Outfits</span>
+                            </div>
+                        </div>
+                        <div class="account-pricing">
+                            <div class="price-row">
+                                <span class="price-label">Seller Price</span>
+                                <span class="price-value">Rs. 11,000</span>
+                            </div>
+                            <div class="price-row">
+                                <span class="price-label">Service Fee</span>
+                                <span class="price-value">Rs. 1,000</span>
+                            </div>
+                            <div class="price-row total">
+                                <span class="price-label">Buyer Total</span>
+                                <span class="price-value">Rs. 12,000</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="account-footer">
+                        <button class="btn btn-primary btn-full" onclick="handleBuyClick('GM002')">
+                            <i class="fas fa-info-circle"></i> Buy Now
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="logo">
+                        <div class="logo-icon">
+                            <i class="fas fa-shield-alt"></i>
+                        </div>
+                        <span>Trust Account Selling SL</span>
+                    </a>
+                    <p>Sri Lanka's most trusted platform for buying and selling social media and gaming accounts. Admin verified and escrow protected.</p>
+                </div>
+                
+                <div class="footer-column">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="categories.html">Categories</a></li>
+                        <li><a href="accounts.html">Browse Accounts</a></li>
+                        <li><a href="sell.html">Sell Account</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="how-it-works.html">How It Works</a></li>
+                        <li><a href="terms.html">Terms & Conditions</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h4>Contact</h4>
+                    <ul>
+                        <li><a href="contact.html">Submit Inquiry</a></li>
+                        <li><a href="mailto:admin@trustaccounts.lk">admin@trustaccounts.lk</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; <span class="current-year">2024</span> Trust Account Selling Sri Lanka. All rights reserved.</p>
+                <p class="footer-disclaimer">This website acts as a trusted intermediary.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Main JavaScript -->
+    <script src="js/main.js"></script>
+</body>
+</html>
